@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://hwaseong.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:d0ac137ec448c5365ea3bfb8dff80132d5f063fab39c018eff70482eac82d4c0:NL+/hHI9BCi+CkEzk7qTug==
